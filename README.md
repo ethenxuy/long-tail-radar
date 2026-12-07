@@ -2,7 +2,7 @@
 
 **Track:** Analytics, Data & Media — Superteam × CoinGecko **Long Tail** hackathon (1–15 Dec 2026)
 **Live demo:** https://ethenxuy.github.io/long-tail-radar/
-**Demo video:** _(link added after recording — see `demo-script.md`)_
+**Demo video:** https://youtube.com/shorts/LFThaex4f1o (2:01)
 
 A radar for Solana's long tail: small-cap tokens, trending DEX pools and brand-new pools, read straight from the CoinGecko API. It answers three questions in one glance: **what's moving, what's new, and what's too thin to touch.**
 
@@ -68,7 +68,7 @@ Built from scratch on 7 Dec 2026, inside the 1–15 Dec build window, for this h
 
 - [x] Public GitHub repo: https://github.com/ethenxuy/long-tail-radar
 - [x] Live demo (GitHub Pages): https://ethenxuy.github.io/long-tail-radar/
-- [ ] Demo video ≤ 3 min (script in `demo-script.md` — record on phone, upload to YouTube/X, add link here)
+- [x] Demo video ≤ 3 min (2:01): https://youtube.com/shorts/LFThaex4f1o
 - [ ] CoinGecko Analyst API access form — fill by **12 Dec 2026, 23:59 UTC**: https://tally.so/r/4arjxO (needs the Superteam Earn profile)
 - [ ] Submit on Superteam Earn before **15 Dec 2026, 23:59 UTC**: https://superteam.fun/earn/listing/long-tail-analytics-data-and-media-with-coingecko-data/
 - [ ] Screenshots (2–4) — capture from the live Pages site and add here
