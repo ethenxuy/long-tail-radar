@@ -6,6 +6,13 @@
 
 A radar for Solana's long tail: small-cap tokens, trending DEX pools and brand-new pools, read straight from the CoinGecko API. It answers three questions in one glance: **what's moving, what's new, and what's too thin to touch.**
 
+## Screenshots
+
+![Top — LIVE DATA badge](screenshots/01-top-live.png)
+![Radar readout](screenshots/02-readout.png)
+![Screener, Micro band, sorted by 24h gain](screenshots/03-screener-micro.png)
+![Token detail — 7-day chart](screenshots/04-ita-chart.png)
+
 ## What it does
 
 - **Radar readout** — live-computed stats, not hand-written copy: tokens scanned, how many sit in the $100k–$100M FDV band, up vs down in 24h, median 24h move, top gainer, band volume, and new pools in the last hour.
@@ -71,7 +78,7 @@ Built from scratch on 7 Dec 2026, inside the 1–15 Dec build window, for this h
 - [x] Demo video ≤ 3 min (2:01): https://youtube.com/shorts/LFThaex4f1o
 - [ ] CoinGecko Analyst API access form — fill by **12 Dec 2026, 23:59 UTC**: https://tally.so/r/4arjxO (needs the Superteam Earn profile)
 - [ ] Submit on Superteam Earn before **15 Dec 2026, 23:59 UTC**: https://superteam.fun/earn/listing/long-tail-analytics-data-and-media-with-coingecko-data/
-- [ ] Screenshots (2–4) — capture from the live Pages site and add here
+- [x] Screenshots (4) — captured from the live demo during the 2:01 demo video, in `screenshots/` and shown above
 
 ## Notes
 
